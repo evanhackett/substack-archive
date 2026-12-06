@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Login cookies must never be committed.
+cookies.txt
+*cookies*.txt
+.env

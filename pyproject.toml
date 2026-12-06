@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "substack-archive"
+description = "Archive Substack publications as offline HTML and Markdown, with images and comments."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+dynamic = ["version"]
+keywords = ["substack", "archive", "backup", "markdown"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Archiving :: Backup",
+]
+
+[project.scripts]
+substack-archive = "substack_archive.cli:main"
+
+[tool.setuptools]
+packages = ["substack_archive"]
+
+[tool.setuptools.dynamic]
+version = { attr = "substack_archive.__version__" }
+
+[tool.ruff]
+line-length = 120
